@@ -1,0 +1,139 @@
+body {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    margin: 0;
+}
+.card-item {
+display: flex;
+flex-direction: column;
+align-items: center;
+margin: 40px 0;
+}
+.card-item .card-logo{
+    width: 184px;
+    margin-bottom: 60px;
+}
+.card-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card-main-1{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.card-main-1 img{
+    width: 81px;
+}
+.card-main-2 img{
+    width: 590px;
+    margin-right: 120px;
+}
+.card-text{
+    position: relative;
+    bottom: 53px;
+}
+.card-main-3 .card-text h1{
+    width: 203px;
+    font-weight: 400;
+    font-size: 72px;
+    color: black;
+}
+.card-main-3 .card-text h3{
+    width: 387px;
+    font-size: 36px;
+    font-weight: 300;
+    color: black;
+    margin-bottom: 40px;
+    position: absolute;
+    top: 50px;
+}
+.card-main-3 .card-text .card-star{
+    width: 30px;
+    margin: 0px 11px ;
+    margin-top: 32px;
+}
+.card-price{
+    display: flex;
+    align-items: center;
+    position: relative;
+    margin: 56px 0;
+}
+.card-price p{
+width: 82px;
+font-weight: 400;
+font-size: 18px;
+color: black;
+}
+.card-price h2{
+width: 284px;
+font-weight: 700;
+font-size: 48px;
+color: black;
+position: absolute;
+right: 20px;
+}
+.card-text p{
+width: 387px;
+font-weight: 300;
+line-height: 21px;
+font-size: 14px;
+color: black;
+margin-bottom: 32px;
+}
+.card-button{
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    text-align: center;
+}
+.social-icon{
+    padding: 30px 81px;
+    background-color: black;
+    color: #ffffff;
+    text-decoration: none;
+    width: 184px;
+    font-weight: 400;
+    font-size: 18px;
+}
+.social-icon-2{
+    padding: 30px 81px;
+    background-color: #ffffff;
+    border: 1px solid black;
+    color: #000;
+    text-decoration: none;
+    width: 184px;
+    font-weight: 400;
+    font-size: 18px;
+}
+.social-icon:hover, .social-icon-2:hover{
+    opacity: 0.8;
+    transition: 0.3s;
+}
+@media screen and (max-width: 768px) {
+    .card-item{
+        margin: 20px;
+    }
+    .card-section {
+        flex-direction: column;
+        gap: 40px;
+    }
+    .card-main-2 img{
+        margin-right: 0;
+        width: 100%;
+    }
+    
+}
+@media screen and (max-width: 480px) {
+    .card-main-3 .card-text h1{
+        font-size: 48px;
+    }
+    .card-main-3 .card-text h3{
+        font-size: 24px;
+        top: 40px;
+    }
+    .card-price h2{
+        font-size: 32px;
+    }
+}
